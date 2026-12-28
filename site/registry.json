@@ -1,0 +1,76 @@
+{
+  "schema": 2,
+  "namespace": "@nolia",
+  "name": "Nolia official plugins",
+  "publicKey": "ed25519:nsnjmW0N0t6dsvrLK5vAQe4pfNlZo31AzCYMGV085mQ=",
+  "generatedAt": "2026-12-28T14:07:44.510Z",
+  "plugins": [
+    {
+      "id": "@nolia/bus-arrival",
+      "name": "Bus arrivals",
+      "version": "1.1.0",
+      "package": "bus-arrival-1.1.0.nolia",
+      "sha256": "18653237c3a885cbcc2ae28cc35060bbff9b95afee41382a275b53ad8590c8a1",
+      "bytes": 14005,
+      "author": "Nolia",
+      "description": "The next two buses at your Singapore bus stops, in minutes. Needs a free LTA DataMall API key.",
+      "icon": "bus"
+    },
+    {
+      "id": "@nolia/claude-code-plugin",
+      "name": "Claude Code",
+      "version": "1.0.0",
+      "package": "claude-code-plugin-1.0.0.nolia",
+      "sha256": "f4c4f085a039001412c9496eea694914dc591bfe5a22822a6023719ba2337488",
+      "bytes": 4020,
+      "author": "Nolia",
+      "description": "Allow or deny Claude Code's permission requests on Nolia, and see when it is done or stuck. Needs the Nolia plugin for Claude Code on the computer that runs it (xavieroyj/nolia-claude-code-plugin).",
+      "icon": "code"
+    },
+    {
+      "id": "@nolia/hacker-news",
+      "name": "Hacker News",
+      "version": "1.0.0",
+      "package": "hacker-news-1.0.0.nolia",
+      "sha256": "2e7074bdf00ce12ca2af205629e89df32da1095cf989655a8113198b4d1578e1",
+      "bytes": 3456,
+      "author": "Nolia",
+      "description": "The front page's headlines",
+      "icon": "newspaper"
+    },
+    {
+      "id": "@nolia/interconnection",
+      "name": "Message",
+      "version": "1.0.0",
+      "package": "interconnection-1.0.0.nolia",
+      "sha256": "28efd4cf52abb78734c379078bfc037855e211880440bc1dbaafde7f6d3e9840",
+      "bytes": 1479,
+      "author": "Nolia",
+      "description": "Shows a message sent from the home network",
+      "icon": "message-circle"
+    },
+    {
+      "id": "@nolia/opencode-plugin",
+      "name": "OpenCode",
+      "version": "1.0.0",
+      "package": "opencode-plugin-1.0.0.nolia",
+      "sha256": "aaead4d742511fd8d5fb97d7bfc7ad5690fdc17c9396b70bf4eab1881cdca49c",
+      "bytes": 2527,
+      "author": "Nolia",
+      "description": "Allow or deny OpenCode's permission requests on Nolia, and see when a session finishes or fails. Needs the Nolia plugin for OpenCode on the computer that runs it (xavieroyj/nolia-opencode-plugin).",
+      "icon": "code"
+    },
+    {
+      "id": "@nolia/weather",
+      "name": "Weather",
+      "version": "1.0.0",
+      "package": "weather-1.0.0.nolia",
+      "sha256": "fa99e73c821ced633ababbdf9be5420e0fe2444ce906c44cf8f2b9f17588b489",
+      "bytes": 4263,
+      "author": "Nolia",
+      "description": "Today's weather where you live, on a page of its own",
+      "icon": "cloud-sun"
+    }
+  ],
+  "revoked": []
+}
