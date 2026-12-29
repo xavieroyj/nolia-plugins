@@ -9,3 +9,7 @@ Open **Plugins → Plugin store** in the app. The official catalog lists Weather
 Hacker News, Claude Code, OpenCode, Message, and Bus arrivals.
 
 See [Publishing SDK v1 plugins](PUBLISHING.md) for the owner workflow.
+
+## Licence
+
+Apache 2.0, see [LICENSE](LICENSE). Included software: [THIRD_PARTY.md](THIRD_PARTY.md).
